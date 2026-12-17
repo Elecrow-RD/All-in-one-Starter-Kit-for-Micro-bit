@@ -8,7 +8,11 @@ https://www.elecrow.com/all-in-one-starter-kit-for-micro-bit-common-board-design
 
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
-| 1    | V1.0     | V1.0     | latest |
+| 1    | V1.0     | V1.0     | old |
+| 2    | V1.1     | V1.0     | latest |
+
+**New Version Update**
+Version 1.1 features an upgraded power supply section, which improves product performance; the code remains the same as in the previous version.
 
 ### 3, product information
 
